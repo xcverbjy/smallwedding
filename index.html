@@ -72,7 +72,7 @@
       </button>
     </div>
 
- 
+ <script>
     function shareInvitation() {
       const url = window.location.href;
       if (navigator.clipboard && navigator.clipboard.writeText) {
@@ -84,7 +84,7 @@
         fallbackShare();
       }
     }
-  <script>
+  
     function fallbackShare() {
       const url = window.location.href;
       const textarea = document.createElement('textarea');
